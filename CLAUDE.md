@@ -20,11 +20,11 @@ Niet in de repo vastgelegd. De pagina's verwijzen door naar https://taalhulp-fr.
 
 ## Techniek
 
-Statische HTML en JavaScript, geen pakketten, geen build, geen tests. Lettertype Mulish via Google Fonts. In een iframe komt er embed=1 achter de doorverwijzing.
+Statische HTML en JavaScript, geen pakketten, geen build, geen tests. Lettertype Mulish zelf gehost (fonts/, sinds 14-12-2026). In een iframe komt er embed=1 achter de doorverwijzing.
 
 ## Externe diensten en namen van omgevingsvariabelen
 
-Geen omgevingsvariabelen. Alleen Google Fonts en de doorverwijzing naar TaalHulp op Vercel.
+Geen omgevingsvariabelen. Alleen de doorverwijzing naar TaalHulp op Vercel.
 
 ## Hoe het live gaat
 
